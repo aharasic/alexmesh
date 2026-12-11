@@ -81,3 +81,9 @@ This software is experimental and runs with raw socket access. It is not encrypt
 
 ## 🧑‍💻 Author
 **Alex Harasic** – April 2025
+
+---
+
+## Estado
+
+3 commits, último 2025-04-16. Para probarlo se necesitan dos o más máquinas en el mismo segmento Ethernet: los sockets crudos de `scapy` piden root. El diseño está descrito en `paper/alexmesh.tex`. No hay tests.
